@@ -47,6 +47,8 @@
             backdrop-filter: blur(8px);
             transition: opacity 0.5s ease;
             z-index: 20;
+            box-sizing: border-box;
+            padding: 1rem;
         }
         .hidden {
             opacity: 0;
@@ -54,40 +56,43 @@
             transition: opacity 0.5s ease;
         }
         .title {
-            font-size: 2.8rem;
+            font-size: 2.2rem;
             font-weight: 900;
-            letter-spacing: 0.2em;
+            letter-spacing: 0.15em;
             text-transform: uppercase;
             color: #fff;
             text-shadow: 0 0 30px #2ad4ff, 0 0 60px #0077ff;
-            margin-bottom: 0.5rem;
+            margin-bottom: 0.3rem;
             text-align: center;
+            word-break: break-word;
         }
         .subtitle {
-            font-size: 1rem;
+            font-size: 0.9rem;
             color: #aad4f0;
-            letter-spacing: 0.3em;
-            margin-bottom: 2rem;
+            letter-spacing: 0.25em;
+            margin-bottom: 1.5rem;
             text-align: center;
         }
         .menu-grid {
             display: flex;
             flex-direction: column;
-            gap: 1rem;
-            width: 85%;
-            max-width: 400px;
+            gap: 0.8rem;
+            width: 90%;
+            max-width: 360px;
             pointer-events: auto;
+            box-sizing: border-box;
+            margin-bottom: 1.5rem;
         }
         .quest-card {
             background: rgba(20, 30, 50, 0.85);
             border: 1px solid rgba(100, 180, 255, 0.5);
-            border-radius: 16px;
-            padding: 1rem 1.8rem;
+            border-radius: 14px;
+            padding: 0.9rem 1.2rem;
             color: #d0eaff;
             text-align: left;
-            font-size: 1.2rem;
+            font-size: 1rem;
             font-weight: 600;
-            letter-spacing: 0.1em;
+            letter-spacing: 0.06em;
             cursor: pointer;
             transition: all 0.25s ease;
             backdrop-filter: blur(4px);
@@ -96,6 +101,8 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
+            box-sizing: border-box;
+            width: 100%;
         }
         .quest-card.locked {
             opacity: 0.45;
@@ -111,28 +118,37 @@
         .quest-badge {
             background: #1e3a5f;
             border-radius: 20px;
-            padding: 0.2rem 1rem;
-            font-size: 0.8rem;
+            padding: 0.2rem 0.8rem;
+            font-size: 0.7rem;
             color: #acf;
+            white-space: nowrap;
         }
         #upgrade-panel {
             display: flex;
-            flex-direction: row;
-            gap: 1.5rem;
-            margin-top: 1.5rem;
+            flex-direction: column;
+            gap: 0.8rem;
+            width: 90%;
+            max-width: 360px;
             pointer-events: auto;
+            box-sizing: border-box;
+            align-items: stretch;
+            margin-top: 0.2rem;
         }
         .upg-btn {
             background: rgba(0, 20, 40, 0.8);
             border: 2px solid #3a7bd5;
             border-radius: 40px;
-            padding: 0.6rem 1.5rem;
+            padding: 0.7rem 1.2rem;
             color: #b8e2ff;
             font-weight: bold;
             letter-spacing: 0.08em;
             cursor: pointer;
             transition: 0.2s;
             pointer-events: auto;
+            text-align: center;
+            box-sizing: border-box;
+            width: 100%;
+            font-size: 1rem;
         }
         .upg-btn:active {
             background: #2a5f9e;
@@ -146,13 +162,13 @@
             pointer-events: none;
             display: flex;
             justify-content: space-between;
-            padding: 0 20px;
+            padding: 0 16px;
             box-sizing: border-box;
             z-index: 15;
             color: #eaf6ff;
             text-shadow: 0 0 10px #0af;
             font-weight: bold;
-            font-size: 1rem;
+            font-size: 0.85rem;
         }
         .hud-left, .hud-right {
             display: flex;
@@ -163,10 +179,10 @@
             align-items: flex-end;
         }
         .shield-bar, .hull-bar {
-            width: 120px;
-            height: 8px;
+            width: 100px;
+            height: 6px;
             background: #112233;
-            border-radius: 4px;
+            border-radius: 3px;
             overflow: hidden;
             border: 1px solid #1e4a6e;
         }
@@ -190,14 +206,14 @@
             width: 100%;
             display: flex;
             justify-content: space-between;
-            padding: 0 20px;
+            padding: 0 16px;
             box-sizing: border-box;
             pointer-events: none;
             z-index: 15;
         }
         .joystick-zone {
-            width: 130px;
-            height: 130px;
+            width: 110px;
+            height: 110px;
             border-radius: 50%;
             pointer-events: auto;
             background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, rgba(0,0,0,0.2) 70%);
@@ -205,21 +221,21 @@
         }
         .action-buttons {
             display: grid;
-            grid-template-columns: repeat(2, 60px);
-            gap: 12px;
+            grid-template-columns: repeat(2, 52px);
+            gap: 10px;
             pointer-events: auto;
             align-content: center;
             justify-content: end;
         }
         .btn {
-            width: 60px;
-            height: 60px;
+            width: 52px;
+            height: 52px;
             border-radius: 50%;
             background: rgba(10, 20, 40, 0.8);
             border: 2px solid #3a9bd5;
             color: #cde5ff;
             font-weight: 900;
-            font-size: 0.8rem;
+            font-size: 0.7rem;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -245,6 +261,8 @@
             letter-spacing: 0.15em;
             z-index: 30;
             display: none;
+            font-size: 0.9rem;
+            white-space: nowrap;
         }
         .message {
             position: absolute;
@@ -252,7 +270,7 @@
             left: 50%;
             transform: translateX(-50%);
             background: rgba(0,0,0,0.7);
-            padding: 0.8rem 2rem;
+            padding: 0.8rem 1.5rem;
             border-radius: 30px;
             color: #fff;
             font-weight: bold;
@@ -260,6 +278,15 @@
             z-index: 25;
             border: 1px solid #5af;
             display: none;
+            font-size: 0.9rem;
+            white-space: nowrap;
+        }
+        /* Ajustements spécifiques petits écrans */
+        @media (max-width: 400px) {
+            .title { font-size: 1.8rem; }
+            .quest-card { font-size: 0.85rem; padding: 0.7rem 1rem; }
+            .btn { width: 46px; height: 46px; font-size: 0.6rem; }
+            .joystick-zone { width: 90px; height: 90px; }
         }
     </style>
 </head>
@@ -301,22 +328,13 @@
         </div>
     </div>
 
-    <script type="importmap">
-        {
-            "imports": {
-                "three": "https://unpkg.com/three@0.128.0/build/three.module.js",
-                "three/addons/": "https://unpkg.com/three@0.128.0/examples/jsm/"
-            }
+    <!-- Scripts UMD Three.js r128 via CDN (compatible content://) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script>
+        // Vérification que THREE est bien chargé
+        if (typeof THREE === 'undefined') {
+            alert('Erreur de chargement Three.js. Vérifiez votre connexion.');
         }
-    </script>
-
-    <script type="module">
-        import * as THREE from 'three';
-        import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-        import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
-        import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
-        import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
-        import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 
         // ---------- INITIALISATION ----------
         const scene = new THREE.Scene();
@@ -334,23 +352,19 @@
         renderer.outputEncoding = THREE.sRGBEncoding;
         document.body.appendChild(renderer.domElement);
 
-        // Environnement PBR
+        // Environnement PBR simplifié (RoomEnvironment n'est pas dispo en UMD, on utilise une lumière ambiante + quelques spots)
+        // Pour les reflets, on crée un petit environnement via PMREMGenerator avec une scène simple
         const pmremGenerator = new THREE.PMREMGenerator(renderer);
-        const envMap = pmremGenerator.fromScene(new RoomEnvironment(), 0.04).texture;
+        const envScene = new THREE.Scene();
+        envScene.background = new THREE.Color(0x223344);
+        const envLight = new THREE.HemisphereLight(0xffffff, 0x334455, 1.0);
+        envScene.add(envLight);
+        const envMap = pmremGenerator.fromScene(envScene, 0.04).texture;
         scene.environment = envMap;
 
-        // Post-processing
-        const composer = new EffectComposer(renderer);
-        const renderPass = new RenderPass(scene, camera);
-        composer.addPass(renderPass);
-        const bloomPass = new UnrealBloomPass(new THREE.Vector2(window.innerWidth, window.innerHeight), 0.6, 0.4, 0.85);
-        bloomPass.threshold = 0.1;
-        bloomPass.strength = 0.8;
-        bloomPass.radius = 0.5;
-        composer.addPass(bloomPass);
-        const outputPass = new OutputPass();
-        composer.addPass(outputPass);
-
+        // Post-processing (simplifié sans modules externes, on désactive Bloom pour compatibilité)
+        // On garde le rendu standard avec tone mapping.
+        
         // ---------- TEXTURES PROCÉDURALES ----------
         function createCanvasTexture(size, drawFunc) {
             const canvas = document.createElement('canvas');
@@ -417,7 +431,6 @@
         const darkMetal = new THREE.MeshStandardMaterial({ color: 0x404a55, metalness: 0.9, roughness: 0.3, map: hullTex });
         const canopyMat = new THREE.MeshStandardMaterial({ color: 0x111820, metalness: 0.95, roughness: 0.1, emissive: new THREE.Color(0x001020), emissiveIntensity: 0.3 });
 
-        // Fuselages
         const fuselage = new THREE.Mesh(new THREE.CylinderGeometry(0.55, 0.4, 2.8, 16), metalMaterial);
         fuselage.rotation.z = Math.PI/2;
         fuselage.castShadow = true; fuselage.receiveShadow = true;
@@ -433,7 +446,6 @@
         canopy.castShadow = true;
         playerShip.add(canopy);
 
-        // Ailes mobiles (4)
         const wingGroup = new THREE.Group();
         playerShip.add(wingGroup);
         function createWing(side, up) {
@@ -455,7 +467,6 @@
         const wing3 = createWing(1, false); const wing4 = createWing(-1, false);
         wingGroup.add(wing1, wing2, wing3, wing4);
         
-        // Réacteurs
         const engineGlow = new THREE.MeshStandardMaterial({ color: 0x000000, emissive: new THREE.Color(0x33aaff), emissiveIntensity: 2.5 });
         const engineFire = new THREE.Mesh(new THREE.ConeGeometry(0.25, 1.6, 8), engineGlow);
         engineFire.rotation.x = Math.PI/2;
@@ -493,7 +504,6 @@
             scene.add(tie);
             enemies.push(tie);
         }
-        // Ennemis initiaux
         for (let i = 0; i < 6; i++) {
             spawnEnemy(-5 - i*3, 2 + Math.sin(i)*2, -4 + Math.random()*8);
         }
@@ -513,13 +523,8 @@
         }
         scene.add(trenchGroup);
 
-        // Nébuleuse shader
-        const nebulaMat = new THREE.ShaderMaterial({
-            uniforms: { time: { value: 0 } },
-            vertexShader: `varying vec3 vPos; void main(){ vPos = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }`,
-            fragmentShader: `varying vec3 vPos; uniform float time; void main(){ float r = sin(vPos.x*0.8+time)*0.5+0.5; float g = cos(vPos.y*0.7-time*0.4)*0.5+0.5; float b = sin(vPos.z*0.6+time*0.7)*0.5+0.5; gl_FragColor = vec4(r*0.15, g*0.1, b*0.3, 0.6); }`,
-            transparent: true, depthWrite: false, side: THREE.BackSide
-        });
+        // Nébuleuse en fond (simplifiée pour compatibilité)
+        const nebulaMat = new THREE.MeshBasicMaterial({ color: 0x0a0a20, transparent: true, opacity: 0.5, side: THREE.BackSide });
         const nebula = new THREE.Mesh(new THREE.SphereGeometry(80, 32, 32), nebulaMat);
         scene.add(nebula);
 
@@ -537,7 +542,7 @@
         const stars = new THREE.Points(starsGeo, starsMat);
         scene.add(stars);
 
-        // ---------- LUMIÈRES ----------
+        // Lumières
         const ambient = new THREE.AmbientLight(0x334466, 0.8);
         scene.add(ambient);
         const sunLight = new THREE.DirectionalLight(0xffeedd, 2.0);
@@ -553,7 +558,7 @@
         sunLight.shadow.camera.bottom = -20;
         scene.add(sunLight);
 
-        // ---------- AUDIO (Web Audio API) ----------
+        // ---------- AUDIO ----------
         let audioCtx;
         function initAudio() {
             if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
@@ -587,7 +592,6 @@
         let gameActive = false;
         let speedBoost = false;
         let rollActive = false;
-        let targetLockedEnemy = null;
         let lockIndicator = document.getElementById('lock-indicator');
         let questNameEl = document.getElementById('quest-name');
         let scoreEl = document.getElementById('score-display');
@@ -655,7 +659,6 @@
             playLaserSound();
         }
         function spawnEnemiesForQuest(num) {
-            // Ajoute des ennemis selon la quête
             for (let i = 0; i < 4 + num*2; i++) {
                 spawnEnemy(-8 - i*2, 2.5 + Math.sin(i), -5 + Math.random()*10);
             }
@@ -666,7 +669,7 @@
         document.getElementById('upg-torpedo').onclick = () => { torpedoCount += 3; saveProgress(); updateHUD(); };
         document.getElementById('upg-engine').onclick = () => { speedBoost = true; saveProgress(); updateHUD(); };
 
-        // Contrôles
+        // Contrôles tactiles
         const joystickArea = document.getElementById('joystick-area');
         let joystickActive = false, joystickCenter = {x:0, y:0}, joystickVec = {x:0, y:0};
         joystickArea.addEventListener('touchstart', (e) => {
@@ -687,12 +690,10 @@
         function fireLaser() {
             if (!gameActive) return;
             playLaserSound();
-            // Effet visuel simple
             const laserGlow = new THREE.Mesh(new THREE.SphereGeometry(0.15, 4, 4), new THREE.MeshBasicMaterial({color:0xff2200}));
             laserGlow.position.copy(playerShip.position);
             scene.add(laserGlow);
             setTimeout(() => scene.remove(laserGlow), 150);
-            // Détection de hit
             enemies.forEach(enemy => {
                 if (Math.random() > 0.4 && enemy.userData.hp > 0) {
                     enemy.userData.hp -= 1;
@@ -709,7 +710,6 @@
             if (!gameActive || torpedoCount <= 0) return;
             torpedoCount--; updateHUD();
             playExplosionSound();
-            // Verrouillage auto et explosion
             if (enemies.length) {
                 const target = enemies[0];
                 scene.remove(target); enemies.shift(); score += 500; updateHUD();
@@ -731,45 +731,35 @@
             const dt = clock.getDelta();
             const time = clock.elapsedTime;
 
-            // Mise à jour nébuleuse
-            nebulaMat.uniforms.time.value = time * 0.1;
-
-            // Mouvement joueur
             if (gameActive) {
                 playerShip.position.x += joystickVec.x * 0.15;
                 playerShip.position.y += joystickVec.y * 0.12;
                 playerShip.position.y = Math.max(-0.5, Math.min(4.5, playerShip.position.y));
                 if (rollActive) playerShip.rotation.z += 0.2;
                 else playerShip.rotation.z *= 0.9;
-                // Défilement tranchée
                 camera.position.x = playerShip.position.x * 0.5;
                 camera.position.y = playerShip.position.y * 0.6 + 1.5;
                 camera.lookAt(playerShip.position.x * 0.8, playerShip.position.y * 0.7, -10);
             }
 
-            // Gestion des ennemis
             enemies.forEach(enemy => {
                 enemy.position.z += 0.05;
                 if (enemy.position.z > 8) enemy.position.z = -15;
                 enemy.rotation.y += 0.02;
             });
 
-            // Verrouillage automatique
             if (enemies.length && gameActive) {
-                const nearest = enemies[0];
                 lockIndicator.style.display = 'block';
             } else lockIndicator.style.display = 'none';
 
             updateHUD();
-            composer.render();
+            renderer.render(scene, camera);
         }
 
-        // Resize
         window.addEventListener('resize', () => {
             camera.aspect = window.innerWidth / window.innerHeight;
             camera.updateProjectionMatrix();
             renderer.setSize(window.innerWidth, window.innerHeight);
-            composer.setSize(window.innerWidth, window.innerHeight);
         });
 
         // Initialisation
